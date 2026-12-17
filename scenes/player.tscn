@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://c32aqq4uoi70b"]
+
+[ext_resource type="Script" uid="uid://6kqpejlhix66" path="res://scenes/player.gd" id="1_g2els"]
+[ext_resource type="Texture2D" uid="uid://c7mmtdb4yl1b4" path="res://scenes/pixil-frame-0 (1).png" id="2_qhqgy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fqtu8"]
+size = Vector2(59, 60)
+
+[node name="Player" type="CharacterBody2D" unique_id=2037195529]
+motion_mode = 1
+script = ExtResource("1_g2els")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=766677974]
+texture = ExtResource("2_qhqgy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=908748441]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_fqtu8")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1421688206]
+offset = Vector2(300, 0)
+limit_top = 0
+limit_bottom = 640
